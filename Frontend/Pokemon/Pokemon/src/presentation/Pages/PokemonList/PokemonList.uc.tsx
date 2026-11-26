@@ -5,6 +5,7 @@ export function PokemonList() {
     return (
         <div>
             <PokeTree />
+            
         </div>
     )
 }

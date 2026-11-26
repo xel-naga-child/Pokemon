@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useRef } from "react";
 import { PokemonListDetailService } from "../../../services/PokeServices.ts";
 import type { Pokemon } from "../../../dto/Pokemon.ts";
 
