@@ -1,6 +1,7 @@
 import { Tree, Spin } from "antd";
 import { usePokeTree } from "./PokeTree.cb.ts";
 import { useOnInView } from "react-intersection-observer";
+import '../../../styles/pokemon.css'
 
 export const PokeTree = () => {
   //#hooks
@@ -35,7 +36,8 @@ export const PokeTree = () => {
 
   return (
     <>
-      <Tree treeData={treeData} showIcon={true} />;<div ref={trackingRef}></div>
+      <Tree treeData={treeData} className="tree" showIcon={true} />
+      <div ref={trackingRef}></div>
     </>
   );
 };
